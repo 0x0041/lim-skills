@@ -63,7 +63,7 @@ def main() -> int:
         primary = sum(1 for e in entries if e.get('kind') == 'primary')
         rows.append((title, len(entries), primary))
         parts += [f'## {title}', '', f'Total {len(entries)}: primary {primary}, secondary {len(entries) - primary}.', '']
-        parts += ['| # | Source | Type | Date | Link |', '|---|---|---|---|---|---|']
+        parts += ['| # | Source | Type | Date | Link |', '|---|---|---|---|---|']
         for number, entry in enumerate(entries, 1):
             url = str(entry.get('url') or '')
             kind = 'primary' if entry.get('kind') == 'primary' else 'secondary'
