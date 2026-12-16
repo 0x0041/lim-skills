@@ -16,9 +16,9 @@ A distilled edition of the general-purpose skills of a personal AI assistant bui
 Layout:
 
 ```text
-skills/<skill-name>/SKILL.md         # the skill
-skills/<skill-name>/references/      # optional depth, loaded on demand
-skills/<skill-name>/scripts/         # optional helper scripts
+skills/<skill-name>/SKILL.md        # the skill
+skills/<skill-name>/references/     # optional depth, loaded on demand
+skills/<skill-name>/scripts/        # optional helper scripts
 LICENSE                             # MIT
 README.md
 ```
