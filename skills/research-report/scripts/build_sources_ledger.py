@@ -71,7 +71,7 @@ def main() -> int:
             parts.append(f'| {prefix}{number} | {esc(entry.get("title"))} | {kind} | {esc(entry.get("date"))} | {link} |')
         parts.append('')
 
-    parts += ['## Summary', '', '| Group | Total | Primary |', '|---|---|---|---|']
+    parts += ['## Summary', '', '| Group | Total | Primary |', '|---|---|---|']
     for title, total, primary in rows:
         parts.append(f'| {title} | {total} | {primary} |')
     parts.append(f'| **Total** | **{sum(r[1] for r in rows)}** | **{sum(r[2] for r in rows)}** |')
