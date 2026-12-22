@@ -1,0 +1,21 @@
+# Private terms for release_gates.py (gate A3) and trace_gate.py.
+#
+# Copy this file OUT of any tree you publish, replace the invented entries with your own
+# words, and pass it with --terms FILE (or RELEASE_TERMS_FILE). The real list is private
+# itself: the gates refuse a list that lies inside the tree they check.
+#
+# One entry per line, case-insensitive. An entry is found anywhere, also inside a longer
+# word. The prefix "word:" limits it to whole words: use it for short names that are part
+# of ordinary words. Lines that start with # and blank lines are ignored.
+#
+# Worth listing: your names and nicknames in every spelling and script you use, the name of
+# your assistant, the login on your machine, host and disk names, the city, the employer,
+# street and family names, private project names, services only you would mention.
+#
+# Every entry below is invented.
+Marisol Quennewick
+word:quen
+word:Tobbit
+quennewick-laptop
+Project Lanternfish
+Vellmoor
